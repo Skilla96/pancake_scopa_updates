@@ -1,0 +1,12 @@
+{
+  "latest": "1.1.0",
+  "message": "You are running the latest version of Pancake Scopa.",
+  "download": "https://TUOSHOP.tebex.io",
+  "changelog": [
+    "Stable multilingual release",
+    "Fixed global language system",
+    "Added /skillascopa admin language menu",
+    "Added escrow ready setup",
+    "Added update checker"
+  ]
+}
